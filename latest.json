@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnZtR3BGTkdKTGxDRDFEdmp6NWhEMWtCVms3eU96MFJpZzBLS1VocXhBcTlnWU9OWDZQWjhYRU40eDc0dkpuN2MrREM3aDQyemdnSlMvamRQRit3Vy9obmNTUWhYWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE5NDMwCWZpbGU6RWFzeUNvaW4gVG90ZW1fMi4zLjE2X3g2NC1zZXR1cC5leGUKNG9nc2ZwdFZJa01sTmhKNEF0UGx3czB2ODJacXZFMnUxNVp1c0o0R0xCMTNBYnJGTE9qbFMwTHRabTI0MzhZamhxelNzYm9xRHpmSWdZdEFoZlBtQ3c9PQo=",
-                                             "url":  "https://github.com/PaoloViero/easycoin-totem-releases/releases/download/v2.3.16/EasyCoin.Totem_2.3.16_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnZtR3BGTkdKTGtuT2JEdHJmWEd0MU1FY0R1RXQvcnIzRGZldGtUaCt1SWRBZXY2OTczNURJT2ZrVEVscTUzYXRZZXFoU2lGUjFBWWw4K0xGTTNyR3lVRW0xLzA0TVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgxODgxCWZpbGU6RWFzeUNvaW4gVG90ZW1fMi40LjBfeDY0LXNldHVwLmV4ZQpsY3VEUENXNUtWMXZsSkF4MmM3aHhpZ3JlS0JUV1hBbkwvaG1Ob2ZBbC9DNGs2YkRxazc0LzRJNGJ6QzRub01leWxYK1d4ei9xMEd4Vkt0bVNuUzhDdz09Cg==",
+                                             "url":  "https://github.com/PaoloViero/easycoin-totem-releases/releases/download/v2.4.0/EasyCoin.Totem_2.4.0_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-05T07:55:44Z",
-    "version":  "2.3.16",
-    "notes":  "Aggiornamento EasyCoin Totem versione 2.3.16."
+    "pub_date":  "2026-12-28T18:21:03Z",
+    "version":  "2.4.0",
+    "notes":  "Aggiornamento EasyCoin Totem versione 2.4.0."
 }
